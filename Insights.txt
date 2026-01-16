@@ -1,0 +1,9 @@
+1. Top Revenue Categories: Electronics and Clothing contribute over 50% of total sales, making them the key revenue drivers.
+
+2. High Volume, Moderate Revenue: Books category has a high number of transactions but moderate sales revenue, indicating lower per-item value.
+
+3. Regional Performance: West region generates the highest overall sales, while Central region consistently underperforms across multiple categories.
+
+4. Profitability Trends: Electronics and Clothing maintain the highest average profit margin (~25%), whereas Central region shows lower margins compared to West and South.
+
+5. Growth Opportunities: South region shows strong performance in key segments, and East region demonstrates moderate sales, indicating potential for growth in underperforming categories.
